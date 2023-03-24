@@ -1,4 +1,4 @@
-# CART 315 Exploration Prototype 4
+# CART 315 Exploration Prototype 4 - First Iteration
 
 ## <b>Design Hypothesis</b>
 
@@ -63,12 +63,7 @@ By providing a tutorial level to get playtesters familiar with the controls, I b
   ### <b>Player 3: Marguerite</b>
   
   <ul><li>First person to read the instructions</li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ul>
+      <li>Took her time to play and go around the obstacles</li></ul>
 
   <b>Q&A</b>
 
@@ -76,7 +71,7 @@ By providing a tutorial level to get playtesters familiar with the controls, I b
       <li>I like the big difference between the 2nd stage and this last one because it changes scenery from an easy straight path to a more challenging unknown map</li>
       <li>The perspective was already messing with me and this sideway platform really did me good...Good job haha!</li>
       <li>The music is nice and I think you should keep it but change its speed and length so it can act as a timer too</li>
-      <li>12 tries and got past the sideway door obstacle but got tricked by the big block</li>
+      <li>12 tries and got past the sideway door obstacle but got tricked by the big block (did not give up)</li>
       <li>I only noticed it at the last minute and I was rushing but I died before I could reach the time limit, but it is definitely a stress factor when you just arrived on this new challenging map. Maybe not after restarting the stage for a bit but still a nice touch to the stress factor</li></ol>
 
   <b>Comments:</b> 
@@ -97,21 +92,19 @@ By providing a tutorial level to get playtesters familiar with the controls, I b
 
   <b>Q&A</b>
 
-  <ol><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ol>
+  <ol><li>I think the tutorial is helpful since I discovered that there are more to the controls than just moving and jumping</li>
+      <li>From what I see and understand, the 3rd level is like a maze and so much more complex with its different angles, and I like it but maybe pace the level of difficulty so it won't be too drastic. However, I think the progression is good, just don't jump into the sideway right away</li>
+      <li>The camera angle has power over the controls! Wow. I like it, challenging and difficult in a good way</li>
+      <li>Different soundtracks for different colour schemes would be nice, and if you are looking to change up the colour palette and scenery</li>
+      <li>15 tries and got past the sideway door obstacle and tricky x-ray block but went the wrong way to find the purple platform (did not give up, only at the end when the playtesting time was up.</li>
+      <li>I noticed the timer but didn't care about it haha</li></ol>
 
   <b>Comments:</b> 
 
-  <ul><em><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></em></ul> 
+  <ul><em><li>Crouching is nice. It adds more to make the game flourish</li>
+      <li>I like the words of encouragement because it motivates me to continue</li>
+      <li>The long fall helps regain composure. You can have a restart button so it could be quicker too</li>
+      <li>Making it more interesting with moving stages for the very last level would be nice since it seems impossible haha</li></em></ul> 
   
   ### <b>Player 5: </b>
   
