@@ -150,78 +150,19 @@ Based on the previous playtesting session, the gap between the plain ordinary ea
       <li>Oh no! The bag is preventing me to go through! This is even more hard now that I know this. Nooo, haha!</li>
       <li>One thing I would point out is that the colour palette of the backpack doesn't fit the atmosphere of the game</li></em></ul> 
 
-  ### <b>Player 7: </b>
-  
-  <ul><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ul>
-
-  <b>Q&A</b>
-
-  <ol><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ol>
-
-  <b>Comments:</b> 
-
-  <ul><em><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></em></ul> 
-
-  ### <b>Player 8: </b>
-  
-  <ul><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ul>
-
-  <b>Q&A</b>
-
-  <ol><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ol>
-
-  <b>Comments:</b> 
-
-  <ul><em><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></em></ul> 
-
 ### <b>Common Issues<b>
   
-  <ul><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ul>
+  <ul><li>Too difficult?! Need more checkpoints</li>
+      <li>Backpack became an extra obstacle despite the personality touch</li></ul>
 
   ### <b>Suggestions or Improvements to make<b>
 
-  <ul><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ul>
+  <ul><li>Add more checkpoints before difficult obstacles</li>
+      <li>Remove the collider from the backpack (as some find it annoying while others find it challenging)</li>
+      <li>Add more tips and tricks to help bypass the obstacles</li></ul>
 
   ## <b>What did I learn?</b>
+
+  Based on the previous playtest, I created more levels with a variety of complex features. As the player advances through levels, it becomes more challenging but I intentionally made the levels as part of a tutorial for the added features. That said, I learned that despite the extra motivational messages and simple instructions throughout each level it was not enough to help the player bypass the obstacle and reach the end. Each playtester commented and gave feedback that they love the game, and it has potential and it is challenging. However, they can barely pass Level 2 or 3. Yet, I had planned to make 10 levels...I thought that it was moderately easy but maybe that is because I playtested so many times that I know all the tricks to bypass the obstacles and so I have gained immunity to my own playtesting. However, I do not plan to make a game that becomes boring because it's too predictable so I think I will leave it this way.
+
+  That said, I conclude that playtesters were too consumed by their impatience-ness to take their time to analyze their surroundings and their situation to bypass the obstacles to complete Levels 2 and 3. Though I agree that checkpoints should be placed at multiple areas on the platform to incite the motivation of playtesters, giving them some encouragement that they achieved this far and that they can make it to the end, I believe that if they took their time to figure out the little tricks I thought of myself when I playtested over 10 times, they would reach the end of each level quite fast. Nevertheless, for this playtesting session, only 2 playtesters took their time and tried to strategize without rushing to the end of the platform. For the next and final playtest, I will continue to add all the levels I had planned to incorporate in my game and to consider the suggestions and improvements I have observed from this playtesting session.
