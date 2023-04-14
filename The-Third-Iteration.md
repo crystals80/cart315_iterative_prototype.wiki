@@ -59,66 +59,51 @@ Based on the previous playtesting sessions, due to my immunity in playtesting my
       <li>[Level 2] The soundtracks and audio effects are fitting for the game and sound effects</li>
       <li>[Level 3] I suggest changing the crouching control from LEFT SHIFT to RIGHT CTRL because it is kinda awkward to control</li></em></ul>  
 
-  ### <b>Player 3: </b>
+  ### <b>Player 3: Man</b>
   
-  <ul><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ul>
+  <ul><li>Takes time to learn controls and to observe</li>
+      <li>Skipped Level 2 to play Level 4 for the questions</li>
+      <li>Struggle with obstacles once started Level 2</li></ul>
 
   <b>Q&A</b>
 
-  <ol><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ol>
+  <ol><li>The timer is no stress at all and I'm too busy trying to figure out the map</li>
+      <li>The number of (unknown) levels is much more stressful than the heart system because I'm not confident to succeed the levels</li>
+      <li>The checkpoints are good. I think it's useful and helpful.</li>
+      <li>I didn't paid attention to that</li>
+      <li>I like them, they are helpful</li></ol>
 
   <b>Comments:</b> 
 
-  <ul><em><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></em></ul> 
+  <ul><em><li>[Tutorial] The sound is not too dramatic and is actually motivating</li>
+      <li>[Level 1] I see a type of platform different for each stage and I like the messages, quite motivating</li>
+      <li>[Level 2] Oh? I can actually fall off the platform</li></em></ul> 
 
   ### <b>Player 4: </b>
   
-  <ul><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ul>
+  <ul><li>First time playtesting my game</li>
+      <li>[Tutorial] Went through it smoothly: read the instructions and familiarize with it pretty quick</li>
+      <li>[Level 1] Smooth playtest: Speed Running</li>
+      <li>Skipped Level 2 to play Level 5 for questions</li></ul>
 
   <b>Q&A</b>
 
-  <ol><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ol>
+  <ol><li>The timer is indeed pressuring since I would probably rush to finish</li>
+      <li>The health system makes me conscious of my actions, going against the timer...</li>
+      <li>The checkpoints are definitely a great idea, even though it took me a while to understand why I was spawn back at the middle and not at the beginning</li>
+      <li>I think it's perfect</li>
+      <li>Yeah, they are lovely and very encouraging</li></ol>
 
   <b>Comments:</b> 
 
-  <ul><em><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></em></ul> 
+  <ul><em><li>[Tutorial] Maybe mention AWSD is possible for controls as well as the arrow keys</li>
+      <li>I like how the avatar compressed itself looking like a tiny version of itself</li>
+      <li>I like the sound effects and soundtracks, especially the game over sound effect (the beep line)</li></em></ul> 
 
   ### <b>Player 5: </b>
   
-  <ul><li></li>
-      <li></li>
+  <ul><li>[Tutorial] Take her time and read the instructions to familiarize with controls</li>
+      <li>[Level 1] Follow through easily: just running to the end</li>
       <li></li>
       <li></li>
       <li></li>
@@ -127,8 +112,8 @@ Based on the previous playtesting sessions, due to my immunity in playtesting my
 
   <b>Q&A</b>
 
-  <ol><li></li>
-      <li></li>
+  <ol><li>The timer is definitely pressuring, for sure</li>
+      <li>The health bar, not really but how does it work? </li>
       <li></li>
       <li></li>
       <li></li>
@@ -136,113 +121,41 @@ Based on the previous playtesting sessions, due to my immunity in playtesting my
 
   <b>Comments:</b> 
 
-  <ul><em><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
+  <ul><em><li>[Level 1] I love the motivational messages! They are cute!</li>
+      <li>[Level 2] I like the increased level of difficulty</li>
+      <li>I like the soundtracks</li>
+      <li>What if RIGHT SHIFT is for sprinting so you can press UP ARROW at the same time as RIGHT SHIFT?</li>
       <li></li>
       <li></li></em></ul> 
 
-  ### <b>Player 6: </b>
+  ### <b>Player 6: Lucien</b>
   
-  <ul><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ul>
+  <ul><li>Did not playtest properly...</li>
+      <li>Skipped around the obstacles trying to find other alternatives to bypass the obstacles</li>
+      <li>Attempted to create a remix with game over sound effects (ex: hitting the obstacles and falling off the platform</li></ul>
 
   <b>Q&A</b>
 
-  <ol><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ol>
+  He didn't answer any question...
 
   <b>Comments:</b> 
 
-  <ul><em><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></em></ul> 
-
-  ### <b>Player 7: </b>
-  
-  <ul><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ul>
-
-  <b>Q&A</b>
-
-  <ol><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ol>
-
-  <b>Comments:</b> 
-
-  <ul><em><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></em></ul> 
-
-  ### <b>Player 8: </b>
-  
-  <ul><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ul>
-
-  <b>Q&A</b>
-
-  <ol><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ol>
-
-  <b>Comments:</b> 
-
-  <ul><em><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></em></ul> 
+  <ul><em><li>I don't like the relaxing music...Give it more beat!</li>
+      <li>TAKE OFF THE COLLIDER ON THE BACKPACK</li>
+      <li>Sick remix hahaha</li></em></ul> 
 
 ### <b>Common Issues<b>
   
-  <ul><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ul>
+  <ul><li>Game is harder than it appears</li>
+      <li>Playtesters rush a lot and don't take their time</li>
+      <li>Crouching control key should not be RIGHT SHIFT</li>
+      <li>Fix health system (make it work)</li>
+      <li>Playtesters would restart due to hitting obstacles before the countdown timer ends</li></ul>
 
   ### <b>Suggestions or Improvements to make<b>
 
-  <ul><li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ul>
+  <ul><li>Use LEFT CTRL for crouching or RIGHT SHIFT for sprinting</li>
+      <li>Give even more spacing between obstacles</li>
+      <li>Somehow make it less difficult</li></ul>
 
   ## <b>What did I learn?</b>
