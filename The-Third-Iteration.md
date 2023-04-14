@@ -103,30 +103,19 @@ Based on the previous playtesting sessions, due to my immunity in playtesting my
   ### <b>Player 5: </b>
   
   <ul><li>[Tutorial] Take her time and read the instructions to familiarize with controls</li>
-      <li>[Level 1] Follow through easily: just running to the end</li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ul>
+      <li>[Level 1] Follow through easily: just running to the end</li></ul>
 
   <b>Q&A</b>
 
   <ol><li>The timer is definitely pressuring, for sure</li>
-      <li>The health bar, not really but how does it work? </li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li></ol>
+      <li>The health bar, not really but how does it work? </li></ol>
 
   <b>Comments:</b> 
 
   <ul><em><li>[Level 1] I love the motivational messages! They are cute!</li>
       <li>[Level 2] I like the increased level of difficulty</li>
       <li>I like the soundtracks</li>
-      <li>What if RIGHT SHIFT is for sprinting so you can press UP ARROW at the same time as RIGHT SHIFT?</li>
-      <li></li>
-      <li></li></em></ul> 
+      <li>What if RIGHT SHIFT is for sprinting so you can press UP ARROW at the same time as RIGHT SHIFT?</li></em></ul> 
 
   ### <b>Player 6: Lucien</b>
   
@@ -159,3 +148,7 @@ Based on the previous playtesting sessions, due to my immunity in playtesting my
       <li>Somehow make it less difficult</li></ul>
 
   ## <b>What did I learn?</b>
+
+  Looking back on the previous playtest sessions, I mostly tried to see if playtesters would play the game properly if I incorporate different features to prevent them to rush. In fact, this game was built to see if playtesters would take their time to strategize despite the timers, health system and other obstacles demanding calculations or instincts to bypass. As I have noticed that most players are game-fluent, especially gaming on a desktop, and they would often use multiple keys at the same time for an optimized experience and efficient gameplay (ex: combo attacks or so). However, as a slower game, when it comes to gaming, I like to take my time therefore I am not good at games that require quick reflexes and optimized combo moves. As a result, I wanted to create a game that tests players' patience and resistance (to rush) by pushing them (closely to forcing them) to slow down and observe their surrounding rather than diving in the game without careful planning.
+
+That said, I conclude that despite the bugs adding a countdown timer to certain levels and a health system will indeed pressure playtesters to rush, even though it would make the game more complete and challengingly amusing. I will fix the crouching control but I will not change the level of difficulty because it will become plain and slightly too easy and so the game will become repetitive and boring after a few levels so I will keep the current level of difficulty sticking my initial concept of the game: testing patience through deception and illusions.
