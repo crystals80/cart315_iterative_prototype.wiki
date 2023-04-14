@@ -43,10 +43,7 @@ Based on the previous playtesting sessions, due to my immunity in playtesting my
   <ul><li>[Tutorial] It went very smoothly even though he skipped the instructions (he playtested my game from the beginning so he sees the progress her and there)</li>
       <li>[Level 1] A total speed run (too easy for him)</li>
       <li>Skipped Level 2 to play Level 3</li>
-      <li>He would move along the side to try harder to succeed in by-passing obstacles (ex: lift chin to make the jump successful but that doesn't change the controls of the game haha)</li>
-      <li></li>
-      <li></li>
-      <li></li></ul>
+      <li>He would move along the side to try harder to succeed in by-passing obstacles (ex: lift chin to make the jump successful but that doesn't change the controls of the game haha)</li></ul>
 
   <b>Q&A</b>
 
@@ -60,10 +57,7 @@ Based on the previous playtesting sessions, due to my immunity in playtesting my
 
   <ul><em><li>[Level 2] I noticed that the game gives off easy vibes but it is harder than it looks.</li>
       <li>[Level 2] The soundtracks and audio effects are fitting for the game and sound effects</li>
-      <li>[Level 3] I suggest changing the crouching control from LEFT SHIFT to RIGHT CTRL because it is kinda awkward to control</li>
-      <li></li>
-      <li></li>
-      <li></li></em></ul>  
+      <li>[Level 3] I suggest changing the crouching control from LEFT SHIFT to RIGHT CTRL because it is kinda awkward to control</li></em></ul>  
 
   ### <b>Player 3: </b>
   
